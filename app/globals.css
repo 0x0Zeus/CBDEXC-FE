@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-white text-black;
+}
+
+/* Remove outline from links when clicked */
+a:focus,
+a:focus-visible {
+  outline: none;
+}
