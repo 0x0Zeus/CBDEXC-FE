@@ -33,6 +33,7 @@ export default function ArticleCard({
         <div className="p-6 flex flex-col flex-grow">
           <div className="flex items-center gap-2 text-sm text-gray-500 mb-3">
             <span>{author}</span>
+            
             <span>•</span>
             <span>{time}</span>
           </div>
